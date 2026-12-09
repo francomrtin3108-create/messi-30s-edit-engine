@@ -1,0 +1,79 @@
+{
+  "duracion_total": 30.0,
+  "resolucion": { "ancho": 1080, "alto": 1920, "fps": 60 },
+  "audio": "audio/track.mp3",
+  "escenas": [
+    {
+      "escena": 1,
+      "archivo": "clips/clip1.mp4",
+      "inicio_clip": 0.0,
+      "fin_clip": 4.0,
+      "velocidad": 0.5,
+      "flash": false,
+      "texto": "EL DÍA QUE EL FÚTBOL CAMBIÓ"
+    },
+    {
+      "escena": 2,
+      "archivo": "clips/clip1.mp4",
+      "inicio_clip": 4.0,
+      "fin_clip": 5.0,
+      "velocidad": 1.0,
+      "flash": true,
+      "texto": "LEO MESSI"
+    },
+    {
+      "escena": 3,
+      "archivo": "clips/clip2.mp4",
+      "inicio_clip": 0.0,
+      "fin_clip": 2.5,
+      "velocidad": 1.2,
+      "flash": false,
+      "texto": "IMPASIBLE"
+    },
+    {
+      "escena": 4,
+      "archivo": "clips/clip2.mp4",
+      "inicio_clip": 2.5,
+      "fin_clip": 5.0,
+      "velocidad": 1.2,
+      "flash": false,
+      "texto": "PURO ARTE"
+    },
+    {
+      "escena": 5,
+      "archivo": "clips/clip3.mp4",
+      "inicio_clip": 0.0,
+      "fin_clip": 3.0,
+      "velocidad": 1.0,
+      "flash": true,
+      "texto": "NO TIENE LÍMITES"
+    },
+    {
+      "escena": 6,
+      "archivo": "clips/clip3.mp4",
+      "inicio_clip": 3.0,
+      "fin_clip": 6.0,
+      "velocidad": 1.0,
+      "flash": false,
+      "texto": "HISTORIA PURA"
+    },
+    {
+      "escena": 7,
+      "archivo": "clips/clip4.mp4",
+      "inicio_clip": 0.0,
+      "fin_clip": 5.0,
+      "velocidad": 0.6,
+      "flash": true,
+      "texto": "ETERNO"
+    },
+    {
+      "escena": 8,
+      "archivo": "clips/clip4.mp4",
+      "inicio_clip": 5.0,
+      "fin_clip": 8.0,
+      "velocidad": 1.0,
+      "flash": false,
+      "texto": "MEMORIAS DEL GOL"
+    }
+  ]
+}
